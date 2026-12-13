@@ -1,18 +1,17 @@
-🎮 Sistema Gamers
+# 🎮 GamerTeam Manager
 
-Gerencie jogadores, atualize pontuações e monte sua equipe!
+**Gerencie jogadores, atualize pontuações e monte sua equipe!**
 
-JavaScript
-Node.js
-
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-green?logo=node.js)
 
 ---
 
-🕹️ Sobre o projeto
+## 🕹️ Sobre o projeto
 
 Projeto desenvolvido em JavaScript e Node.js para gerenciamento de equipes gamer.
 
-✨ Funcionalidades
+## ✨ Funcionalidades
 
 - 🎮 Cadastrar jogadores
 - 🗑️ Remover jogadores
@@ -21,45 +20,47 @@ Projeto desenvolvido em JavaScript e Node.js para gerenciamento de equipes gamer
 - 🏆 Atualizar pontuação
 - 🔎 Buscar jogador por nome
 
-🛠️ Tecnologias
+## 🛠️ Tecnologias
 
 - JavaScript
 - Node.js
 - Prompt Sync
 
-🚀 Instalação
+## 🚀 Instalação
 
+```bash
 npm install
+```
 
-▶️ Executar
+## ▶️ Executar
 
+```bash
 node sistema-gamers.js
+```
 
-🎯 Menu
+## 🎯 Menu
 
-Opção	Ação
+| Opção | Ação |
+|:---:|---|
+| 1 | Cadastrar |
+| 2 | Deletar |
+| 3 | Mostrar equipe |
+| 4 | Calcular média |
+| 5 | Atualizar pontuação |
+| 6 | Buscar jogador |
+| 7 | Sair |
 
-1	Cadastrar
-2	Deletar
-3	Mostrar equipe
-4	Calcular média
-5	Atualizar pontuação
-6	Buscar jogador
-7	Sair
+## 📁 Arquivos
 
-
-📁 Arquivos
-
-- sistema-gamers.js
-- package.json
-- package-lock.json
-- README.md
-
+- `sistema-gamers.js`
+- `package.json`
+- `package-lock.json`
+- `README.md`
 
 ---
 
-🏆 GamerTeam Manager
+**🏆 GamerTeam Manager**
 
-Monte sua equipe. Some pontos. Alcance o topo!
+*Monte sua equipe. Some pontos. Alcance o topo!*
 
 Desenvolvido durante o Trilhas Inova Maranhão.
